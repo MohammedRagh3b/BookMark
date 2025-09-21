@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Bookmark</title>
+</head>
+<body>
+    <main class="vh-100">
+        <div class="container"> 
+
+    <section id="title" class="py-4 d-flex justify-content-center border-bottom border-black dotted-border ">
+        <h1 class="py-2 position-relative">Bookmarker</h1>
+    </section>
+
+    <section id="two" class="border-bottom border-black dotted-border pb-4">
+        <h2 class="d-flex justify-content-center py-3 my-3"><i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i> </h2>
+
+        <label for="siteName" class="form-label"><i class="fa-solid fa-book"></i> Site Name</label>
+      <input type="text" oninput="validateForm(this)" id="siteName" class="form-control mb-4" aria-describedby="Bookmark Name" placeholder="Bookmark Name">
+             <div class="alert alert-danger py-1 mt-1 d-none">Must have at least three latter </div>
+
+
+        <label for="siteUrl" class="form-label"> <i class="fa-solid fa-paperclip"></i> Site Name</label>
+      <input type="text" oninput="validateForm(this)"  id="siteUrl" class="form-control mb-3" aria-describedby="Wbsite URL" placeholder="Wbsite URL">
+             <div class="alert alert-danger py-1 mt-1 d-none">Must be valid (Start with https:// or http://) </div>
+
+      <button class="d-flex justify-content-center btn btn-submit px-5 mx-auto" onclick="addSite()"  >Submit</button>
+    </section>
+
+    <section class="mt-4">
+        <table class="table text-center">
+  <thead>
+    <tr>
+      <th scope="col">index</th>
+      <th scope="col">Website Name</th>
+      <th scope="col">Visit</th>
+      <th scope="col">Delete</th>
+    </tr>
+  </thead>
+  <tbody id="rowData">
+    
+   
+  </tbody>
+</table>
+
+    </section>
+
+
+
+
+
+
+   </div>
+    </main>
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <script src="Js/main.js"></script>
+</body>
+</html>
